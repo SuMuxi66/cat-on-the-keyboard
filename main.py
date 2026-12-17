@@ -27,6 +27,7 @@ def main() -> None:
 
     os.makedirs("/output", exist_ok=True)
     shutil.copyfile(SOURCE, DEST)
+    os.chmod(DEST, 0o644)
 
 
 if __name__ == "__main__":
